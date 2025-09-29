@@ -1,0 +1,13 @@
+body {
+    color: darkslategray;
+}
+
+.flip {
+    display: inline-block;
+    transition: transform 2s;
+    transform-style: preserve-3d;
+    cursor: pointer;
+}
+.flip.hovered {
+    transform: rotateY(180deg);
+}
